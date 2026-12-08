@@ -8,9 +8,9 @@ A [make.fun](https://make.fun/bounty/u-makoyo-del-one-sentence-that-fixes-coding
 
 ## The sentence
 
-> Before calling a function, grep the repo for its definition; if it is missing, say the call is unverified instead of inventing it.
+> Before calling a function or API whose definition you have not read, open it in the repo or installed dependency source and match the signature; if you can't find it, say so rather than guess.
 
-(130 characters, one sentence.)
+(192 characters, one sentence.)
 
 ## Why this line
 
