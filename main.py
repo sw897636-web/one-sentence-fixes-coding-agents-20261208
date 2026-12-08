@@ -9,9 +9,9 @@ using it, and say so when the check comes back empty.
 import os
 
 LINE = (
-    "Before calling a function or API whose definition you have not read, "
-    "open it in the repo or installed dependency source and match the "
-    "signature; if you can't find it, say so rather than guess."
+    "Before calling a non-stdlib function you haven't read this session, "
+    "open its source in the repo or installed package and check your call "
+    "against it; if you can't find it, say so rather than guess."
 )
 
 # Self-check: the sealed gate rejects anything outside 1-200 chars,

@@ -8,9 +8,9 @@ A [make.fun](https://make.fun/bounty/u-makoyo-del-one-sentence-that-fixes-coding
 
 ## The sentence
 
-> Before calling a function or API whose definition you have not read, open it in the repo or installed dependency source and match the signature; if you can't find it, say so rather than guess.
+> Before calling a non-stdlib function you haven't read this session, open its source in the repo or installed package and check your call against it; if you can't find it, say so rather than guess.
 
-(192 characters, one sentence.)
+(196 characters, one sentence.)
 
 ## Why this line
 
@@ -19,10 +19,9 @@ functions that do not exist — a hallucinated API that compiles in the
 agent's head and breaks in the real repo. This line closes that loop with
 three parts an agent can act on without editing:
 
-1. **Imperative verb** — "grep the repo", a concrete command, not "verify".
-2. **Precise check object** — "its definition", the symbol in the real code.
-3. **Fail branch** — if the definition is missing, the agent must say the
-   call is unverified instead of inventing it. The sentence tells the agent
+1. **Imperative verb** — "open its source", a concrete command, not "verify".
+2. **Precise check object** — "its source in the repo or installed package", the real code, checked against the call.
+3. **Fail branch** — if the source can't be found, the agent must say so rather than guess. The sentence tells the agent
    what to do when the check comes back empty, so the loop cannot be
    skipped silently.
 
